@@ -1,0 +1,7 @@
+streamlit
+pandas
+pypdf
+openpyxl
+requests
+python-docx
+reportlab
